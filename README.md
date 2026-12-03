@@ -1,8 +1,8 @@
 <p align="right"><strong>Português</strong> · <a href="./README.en.md">English</a></p>
 
-<p align="center"><a href="https://silviodarko.github.io/"><img src="./assets/profile-portal.svg" width="100%" alt="Sílvio Henrique, criador do SilvOS. Your system. Your rules."/></a></p>
+<p align="center"><a href="https://silviodarko.github.io/"><img src="./assets/profile-portal.svg" width="100%" alt="Sílvio Henrique | Independent engineering"/></a></p>
 
-<p align="center"><strong>Linux independente. Inteligência local. Engenharia com propósito.</strong></p>
+<p align="center"><strong>Engenharia de sistemas · IA local · Automação · Infraestrutura</strong></p>
 
 <p align="center">
 <a href="https://silviodarko.github.io/"><strong>Site oficial ↗</strong></a> &nbsp;·&nbsp;
@@ -13,13 +13,20 @@
 
 ---
 
-## 01 · O projeto
+## 01 · Engenharia independente
 
-Sou desenvolvedor independente brasileiro e criador do **SilvOS**, uma distribuição Linux em desenvolvimento sobre Arch Linux e Wayland. Construo ferramentas que aproximam experiência desktop, inteligência local e automação verificável, mantendo o usuário no controle.
+Sou desenvolvedor independente brasileiro e construo sistemas na interseção entre Linux, inteligência artificial local, engenharia de software e automação. **SilvOS**, **BitelinhoAI** e **UNITY** são frentes complementares de pesquisa e desenvolvimento. Meu foco é tecnologia que funciona localmente, respeita o controle do usuário e consegue se recuperar de falhas.
 
-O ambiente pessoal é utilizado no cotidiano. As novas integrações da distribuição continuam em pré-lançamento.
+Os projetos abrangem uso cotidiano, experimentação em laboratório e desenvolvimento pré-lançamento.
 
-## 02 · A próxima geração
+| Frente | Missão | Estado |
+| --- | --- | --- |
+| **[SilvOS](https://silviodarko.github.io/)** | Sistemas Linux e experiência desktop | Desenvolvimento |
+| **[BitelinhoAI](https://bitelinhoai.github.io/)** | Assistente de IA local, voz e ferramentas | Experimental |
+| **Infraestrutura distribuída** | Orquestração, execução paralela e recuperação | Arquitetura proposta |
+| **Laboratórios de engenharia** | Software, integração, diagnóstico e automação | Pesquisa contínua |
+
+## 02 · Pesquisa e desenvolvimento
 
 <table width="100%">
 <tr>
@@ -80,7 +87,7 @@ Trabalho com integração desktop, inferência local, áudio, automação determ
 
 ---
 
-<p align="center"><strong>Engineering independence, one commit at a time.</strong><br/>Built in Brazil · Independent Linux project</p>
+<p align="center"><strong>Engineering independence, one commit at a time.</strong><br/>Built in Brazil · Independent engineering portfolio</p>
 
 <p align="center"><a href="https://github.com/developer">GitHub Developer Program</a> · <a href="https://github.com/silviodarko?tab=achievements">Conquistas oficiais: Pull Shark e Quickdraw</a></p>
 
