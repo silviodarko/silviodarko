@@ -1,8 +1,8 @@
 <p align="right"><a href="./README.md">Português</a> · <strong>English</strong></p>
 
-<p align="center"><a href="https://silviodarko.github.io/en.html"><img src="./assets/profile-portal.svg" width="100%" alt="Sílvio Henrique, creator of SilvOS. Your system. Your rules."/></a></p>
+<p align="center"><a href="https://silviodarko.github.io/en.html"><img src="./assets/profile-portal.svg" width="100%" alt="Sílvio Henrique | Independent engineering"/></a></p>
 
-<p align="center"><strong>Independent Linux. Local intelligence. Purposeful engineering.</strong></p>
+<p align="center"><strong>Systems engineering · Local AI · Automation · Infrastructure</strong></p>
 
 <p align="center">
 <a href="https://silviodarko.github.io/en.html"><strong>Official website ↗</strong></a> &nbsp;·&nbsp;
@@ -13,13 +13,20 @@
 
 ---
 
-## 01 · The project
+## 01 · Independent engineering
 
-I am a Brazilian independent developer and creator of **SilvOS**, a Linux distribution in development on Arch Linux and Wayland. I build tools connecting desktop experience, local intelligence and verifiable automation while keeping users in control.
+I am a Brazilian independent developer building systems at the intersection of Linux, local AI, software engineering and automation. **SilvOS**, **BitelinhoAI** and **UNITY** are complementary research and development projects. My focus is technology that works locally, respects user control and can recover from failure.
 
-The personal workstation is used daily. The distribution's new integrations remain pre-release.
+Projects span daily use, laboratory experiments and pre-release development.
 
-## 02 · The next generation
+| Research area | Mission | Status |
+| --- | --- | --- |
+| **[SilvOS](https://silviodarko.github.io/)** | Linux systems and desktop experience | Development |
+| **[BitelinhoAI](https://bitelinhoai.github.io/)** | Local AI assistant, voice and tools | Experimental |
+| **Distributed infrastructure** | Task orchestration, parallel execution and recovery | Proposed architecture |
+| **Engineering labs** | Software, integration, diagnostics and automation | Ongoing research |
+
+## 02 · Research and development
 
 <table width="100%">
 <tr>
@@ -80,7 +87,7 @@ I work on desktop integration, local inference, audio, deterministic automation,
 
 ---
 
-<p align="center"><strong>Engineering independence, one commit at a time.</strong><br/>Built in Brazil · Independent Linux project</p>
+<p align="center"><strong>Engineering independence, one commit at a time.</strong><br/>Built in Brazil · Independent engineering portfolio</p>
 
 <p align="center"><a href="https://github.com/developer">GitHub Developer Program</a> · <a href="https://github.com/silviodarko?tab=achievements">Official achievements: Pull Shark and Quickdraw</a></p>
 
