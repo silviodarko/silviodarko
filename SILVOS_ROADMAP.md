@@ -1,6 +1,6 @@
 # SilvOS | Public roadmap / Roteiro público
 
-> Active development · Pré-lançamento · November 2026  
+> Active development · Pré-lançamento · December 2026  
 > No public ISO or release date / Sem ISO pública ou data anunciada.
 
 The engineering repository remains private. This roadmap describes milestones and their acceptance criteria, not operational internals.
@@ -40,7 +40,8 @@ The assistant is designed for local-first interaction and explicit authorization
 
 - [x] Initial package descriptions, isolated package build and temporary GPG signing.
 - [ ] Customized compositor clean build and licensing review.
-- [ ] Trusted release signing, package repository and complete upgrade in disposable VM.
+- [x] Signed N → N+1 update through the installed CLI in a disposable container; installed-VM preflight tested without a real upgrade.
+- [ ] Complete the signed upgrade and rollback on the installed VM; validate the release repository and its signing keys.
 - [ ] Backup, migration, rollback and recovery on a clean installation.
 - [ ] Supported update channel; publish verified commands only after acceptance.
 
@@ -60,6 +61,15 @@ The assistant is designed for local-first interaction and explicit authorization
 - [ ] Publish installation, verification, recovery, accessibility and support documentation.
 - [ ] Provide sanitized evidence and release notes.
 - [ ] Release only after explicit review.
+
+## 07 · BitelinhoAI and automation / BitelinhoAI e automações
+
+- [x] Consulta experimental a repositórios públicos pelo Radar, sem navegador. / Radar prototype queried public repositories without a browser.
+- [ ] Validar a tarefa de programação de ponta a ponta no chat local. / Verify end-to-end coding work from local chat.
+- [ ] Medir e reduzir o custo das rotinas de diagnóstico e coordenação. / Measure and reduce the cost of diagnostics and coordination.
+- [ ] Revisar separadamente o que pode ser publicado, com créditos e licença de cada peça. O código de engenharia continua privado. / Review publishable components individually, with attribution and licensing. Engineering code remains private.
+
+**Autoria / Authorship:** Sílvio Henrique · SilvOS, projeto independente brasileiro / independent Brazilian project. As dependências mantêm seus respectivos créditos e licenças. / Dependencies retain their respective credits and licenses.
 
 ## Engineering principles / Princípios
 
