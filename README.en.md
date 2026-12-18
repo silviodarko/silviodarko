@@ -26,6 +26,8 @@ Projects span daily use, laboratory experiments and pre-release development.
 | **Distributed infrastructure** | Task orchestration, parallel execution and recovery | Proposed architecture |
 | **Engineering labs** | Software, integration, diagnostics and automation | Ongoing research |
 
+The [@BitelinhoAI](https://github.com/BitelinhoAI) profile is the project's public technical journal, with reviewed examples from the SilvOS ecosystem.
+
 ## 02 · Research and development
 
 <table width="100%">
