@@ -26,6 +26,8 @@ Os projetos abrangem uso cotidiano, experimentação em laboratório e desenvolv
 | **Infraestrutura distribuída** | Orquestração, execução paralela e recuperação | Arquitetura proposta |
 | **Laboratórios de engenharia** | Software, integração, diagnóstico e automação | Pesquisa contínua |
 
+O perfil [@BitelinhoAI](https://github.com/BitelinhoAI) reúne o diário técnico público do assistente local e exemplos revisados do ecossistema SilvOS.
+
 ## 02 · Pesquisa e desenvolvimento
 
 <table width="100%">
